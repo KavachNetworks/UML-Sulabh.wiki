@@ -1,1 +1,1 @@
-[Click Me For Class Diagram ](https://github.com/KavachNetworks/UML-Sulabh/blob/master/Class_Diagram_E-Commerce-Sulabh.png)
+[Click Me For Class Diagram](https://github.com/KavachNetworks/UML-Sulabh)
