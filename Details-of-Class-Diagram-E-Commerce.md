@@ -101,5 +101,20 @@ Meta Classes
 Meta Class are also used which defines the behavior of certain classes and their instances.For example- user_meta defines behavior of user modal and their instances , customer model defines behavior of customer modal and their instances, etc.
 
 
+Aggregation between:
+ *   Product Modal - Shopping Cart Modal
+
+Composition Between :
+*    User Modal - Session Modal
+*    Department Modal - Session Modal
+*    Category Modal - Department Modal
+*    Product Modal - Category Modal 
+*    Shopping Cart Modal - Customer Modal
+*    Order Modal - Customer Model
+*    Shipment Modal - Order Modal
+
+
+
+       
 
 
