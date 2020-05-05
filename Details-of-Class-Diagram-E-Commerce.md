@@ -5,72 +5,89 @@ This Page contains a brief details of all modals used in Class Diagram Of E-Comm
 Total Number of Modals = 17
 
 1. User Modal
-   * This Modal will Contain Details of all Users that are connected with our E-Commerce site.
+*    This Modal will Contain Details of all Users that are connected with our E-Commerce site.
 *    Information like User name , email , password, status, registered date ,  activation key etc. 
 
 2. Admin Modal
-   *  This Modal will contain Details of Admin user for our E-Commerce site.
+*     This Modal will contain Details of Admin user for our E-Commerce site.
 *     Admin are also User and need to be registered in User Modal.
 *     Admin Can Perform various administrative actions like update Catalog, update and delete  User etc.3.
 
 3. Customer Modal
-   *  This Model Will contain Details of all users that are Customers of our E-Commerce site.
+*      This Model Will contain Details of all users that are Customers of our E-Commerce site.
 *      It includes Id, Customer name, email, phone , address etc.
 *      Customer can register, login, update profile ,find product etc.
 
 4. Product Modal
-    * This Model Will contain Details of all the Products For our E-Commerce .
+
+*     This Model Will contain Details of all the Products For our E-Commerce .
 *     It includes Product Name , Id, description , quantity, image, etc.
 *     It will Perform Function like update_price(), restock(), get Details of Product, display Product  etc.
 
 5. Category Modal
-     * This Model Will contain Details of Product in form of their Categories so that customer can find products easily.
+
+*      This Model Will contain Details of Product in form of their Categories so that customer can find products easily.
 *      It will Perform functions like add product ,get product , remove product , find product, etc.
 
 6.  Post Modal
-    *  All the details of each posts will be stored in this modal i.e. post of every user on various products are stored 
-*      here.
+
+*      All the details of each posts will be stored in this modal i.e. post of every user on various products are stored 
+        here.
 *      one user can give more than one Post.
 
 7. Comment Modal
-      * All the details of Comments done by users on each post is stored with user id and post id also.
+
+*       All the details of Comments done by users on each post is stored with user id and post id also.
 *       one user can give more than one comment.
 
 8. Order Modal
-    *   This Modal will store information of all orders done by customer along with customer id and order id.
+
+*       This Modal will store information of all orders done by customer along with customer id and order id.
 *       It will store information such as total price , list of ordered products, shipping information,payment method , 
-*       order status, etc.
+        order status, etc.
 *       It will perform functions like place order , cancel order , etc.
 
 9. Selected Product  Modal
-      * This Modal will contain details of products that are selected or added by user by user for purchase.
+
+*       This Modal will contain details of products that are selected or added by user by user for purchase.
 *       It will includes quantity selected and selling price of product.
 *       It has function of updating quantity also.
 
 10. Shopping Cart
-      * This Modal will contains all the product that have been selected by customer and ready for ordering.
+
+*       This Modal will contains all the product that have been selected by customer and ready for ordering.
 *       It will contain information such as customer id , product id, total quantity, date when product  added, list of 
-*       product etc.
+        product etc.
 *       It will perform functions like add , update , delete cart items , empty , checkout, get total price, etc.
 
 11. Address Modal
-      It will store address information of customer such as street , city, state , country , zip code, etc.   
+      
+*       It will store address information of customer such as street , city, state , country , zip code, etc.   
 
 12. Shipment Modal
-      It will Store shipment information such as shipment , address, type, shipped Date , shipment tracking, etc.
-      It will perform function get shipment tracking, shipped or not , shipment price, shipment type , etc.
+
+*       It will Store shipment information such as shipment , address, type, shipped Date , shipment tracking, etc.
+*       It will perform function get shipment tracking, shipped or not , shipment price, shipment type , etc.
+
 13. Session Modal
-      It will contain all the session information and department information of users.
+
+      * It will contain all the session information and department information of users.
+
 14. Department Modal
-      It will contain information of all the departments of our E-Commerce site such as department id , department name , 
-      description.
-      It will perform function such as get categories in our department.
+
+*       It will contain information of all the departments of our E-Commerce site such as department id , department name 
+        description.
+*       It will perform function such as get categories in our department.
+
 15. Catalog Modal
-      This Modal  will use to display product and category on our E-Commerce.
+
+*       This Modal  will use to display product and category on our E-Commerce.
       
 16. Card Modal
-       This Modal will contains card details of customers such as card type , card name , card number , card status , 
-       expiry date , etc.
+
+*        This Modal will contains card details of customers such as card type , card name , card number , card status , 
+          expiry date , etc.
+
 17. Order_status
         This is the enumeration .
 
