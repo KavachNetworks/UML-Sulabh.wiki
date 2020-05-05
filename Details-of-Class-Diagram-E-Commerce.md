@@ -5,15 +5,18 @@ This Page contains a brief details of all modals used in Class Diagram Of E-Comm
 Total Number of Modals = 17
 
 1. User Modal
+
 *    This Modal will Contain Details of all Users that are connected with our E-Commerce site.
 *    Information like User name , email , password, status, registered date ,  activation key etc. 
 
 2. Admin Modal
+
 *     This Modal will contain Details of Admin user for our E-Commerce site.
 *     Admin are also User and need to be registered in User Modal.
 *     Admin Can Perform various administrative actions like update Catalog, update and delete  User etc.3.
 
 3. Customer Modal
+
 *      This Model Will contain Details of all users that are Customers of our E-Commerce site.
 *      It includes Id, Customer name, email, phone , address etc.
 *      Customer can register, login, update profile ,find product etc.
