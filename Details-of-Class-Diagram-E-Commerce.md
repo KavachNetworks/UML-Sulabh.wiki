@@ -54,7 +54,7 @@ Total Number of Modals = 17
 
 *   This Modal will contain details of products that are selected or added by user by user for purchase.
 *   It will includes quantity selected and selling price of product.
-*     It has function of updating quantity also.
+*   It has function of updating quantity also.
 
 10. Shopping Cart
 
