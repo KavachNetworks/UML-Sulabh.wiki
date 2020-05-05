@@ -1,4 +1,4 @@
-**# Welcome To E-Commerce Site**
+                                              **# Welcome To E-Commerce Site**
 
 This Page contains a brief details of all modals used in Class Diagram Of E-Commerce :
 
@@ -9,7 +9,7 @@ Total Number of Modals = 17
 *  This Modal will Contain Details of all Users that are connected with our E-Commerce site.
 *  Information like User name , email , password, status, registered date ,  activation key etc. 
 
-2.** Admin Modal**
+2. **Admin Modal**
 
 *  This Modal will contain Details of Admin user for our E-Commerce site.
 *  Admin are also User and need to be registered in User Modal.
@@ -97,7 +97,7 @@ Total Number of Modals = 17
 *    This contains enumeration literals which has distinct values for order_status such as New, Hold, delivered , 
      shipped , etc.
 
-**Meta Classes **
+**Meta Classes**
 
 Meta Class are also used which defines the behavior of certain classes and their instances.For example- user_meta defines behavior of user modal and their instances , customer model defines behavior of customer modal and their instances, etc.
 
