@@ -75,7 +75,7 @@ Total Number of Modals = 17
 13. **Session Modal**
 
 *   It will contain all the session information with department name of users login.
-*     The function of this modal is to get user along with department name.
+*   The function of this modal is to get user along with department name.
 
 14. **Department Modal**
 
