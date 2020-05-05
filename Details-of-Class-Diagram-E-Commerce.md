@@ -8,6 +8,7 @@ Total Number of Modals = 17
 
 *  This Modal will Contain Details of all Users that are connected with our E-Commerce site.
 *  Information like User name , email , password, status, registered date ,  activation key etc. 
+*    This modal will use to verify login of users, users registered can create, update , delete post and comments.
 
 2. **Admin Modal**
 
@@ -41,7 +42,7 @@ Total Number of Modals = 17
 7. **Comment Modal**
 
 *   All the details of Comments done by users on each post is stored with user id and post id also.
-*   one user can give more than one comment.
+*   one user can add more than one comment.
 
 8. **Order Modal**
 
@@ -84,8 +85,8 @@ Total Number of Modals = 17
 *   It will perform function such as get categories in our department.
 
 15. **Catalog Modal**
-
-*   This Modal  will use to display product and category on our E-Commerce.
+*     It will store a catalog of Product along with their categories.
+*   This Modal  will use to display the product and category on our E-Commerce web page .
       
 16. **Card Modal**
 
