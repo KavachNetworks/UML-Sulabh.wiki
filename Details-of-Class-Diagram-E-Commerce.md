@@ -13,7 +13,7 @@ Total Number of Modals = 17
 
 *  This Modal will contain Details of Admin user for our E-Commerce site.
 *  Admin are also User and need to be registered in User Modal.
-*  Admin Can Perform various administrative actions like update Catalog, update and delete  User etc.3.
+*  Admin Can Perform various administrative actions like update Catalog, update and delete  User etc.
 
 3. Customer Modal
 
