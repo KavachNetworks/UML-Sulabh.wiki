@@ -2,7 +2,7 @@
 
 This Page contains a brief details of all modals used in Class Diagram Of E-Commerce :
 
-Total Number of Modals = 17
+Total Number of Modals = 23
 
 1. **User Modal**
 
@@ -85,18 +85,43 @@ Total Number of Modals = 17
 *   It will perform function such as get categories in our department.
 
 15. **Catalog Modal**
-*     It will store a catalog of Product along with their categories.
+*   It will store a catalog of Product along with their categories.
 *   This Modal  will use to display the product and category on our E-Commerce web page .
       
 16. **Card Modal**
 
-*   This Modal will contains card details of customers such as card type , card name , card number , card status , 
-    expiry date , etc.
+*  This Modal will contains card details of customers such as card type , card name , card number , card status , 
+   expiry date , etc.
 
 17. **Order_status**
 
 *    This contains enumeration literals which has distinct values for order_status such as New, Hold, delivered , 
      shipped , etc.
+
+18. **Sub_Category**
+
+* The Sub_category modal will store all the subcategories details , sub_category id , sub_category name, description , list of products.
+* The function will be to add product ,get product , remove product , find product, etc.
+
+19. Product_Specification
+
+* This Modal will store the specifications of all the products such as color , size, weight, brand_names etc.
+
+20. **Warranty**
+
+* This modal will store the warranty details of the Products.
+
+21. **Availability** 
+
+* This Modal will store the availability of that product in particular area.
+
+22. **Review**
+
+* This modal will store the the review i.e rating of the product given by customers, users.
+
+23. **Image**
+
+* This modal will store the information of images of the product such as image name , image etc.
 
 **Meta Classes**
 
