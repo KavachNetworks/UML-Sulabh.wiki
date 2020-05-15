@@ -103,7 +103,7 @@ Total Number of Modals = 23
 * The Sub_category modal will store all the subcategories details , sub_category id , sub_category name, description , list of products.
 * The function will be to add product ,get product , remove product , find product, etc.
 
-19. Product_Specification
+19. **Product_Specification**
 
 * This Modal will store the specifications of all the products such as color , size, weight, brand_names etc.
 
